@@ -7,3 +7,7 @@ helperscripts/ecotone/output/
 gref4hsi.egg-info/
 sigma_jobs/*
 results/
+
+# Build output
+dist/
+build/
